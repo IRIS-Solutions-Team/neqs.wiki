@@ -35,6 +35,18 @@ To assess convergence, a certain vector norm is used (L1, L2, Linf, or such), $\
 1. Repeat from step 2
 
 
+
+# User settings
+
+
+Setting | Description | Permissible values
+---|---|---
+`max_iterations` | Max count of iterations, $ | Any integer zero or positive
+`func_tolerance` | Function tolerance, $epsilon_y$ | A positive number
+`step_tolerance` | Step tolerance, $k_\text{max}$ | A positive number or `float("inf")`
+
+
+
 # Pseudocode for quasi-Newton step
 
 
