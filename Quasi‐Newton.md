@@ -55,8 +55,8 @@ Setting | Description | Permissible values
 
 [Implementation: use `scipy.sparse.linalg.spsolve` to evaluate $J(x^k)^{-1} \\cdot F(x^k)$]
 
-1. Optimize the step size, $s^k$
+2. Optimize the step size, $s^k$ (Skip for now, set $s^k=1$)
 
-1. Calculate a new candidate, $x^{k+1} = x^{k} + s^{k} \\cdot d^{k}$
+3. Calculate a new candidate, $x^{k+1} = x^{k} + s^{k} \\cdot d^{k}$
 
 
