@@ -28,7 +28,7 @@ To assess convergence, a certain vector norm is used (L1, L2, Linf, or such), $\
 
 1. If tolerance satisfied: function tolerance $\\|y^k\\| < \epsilon_y$ and step tolerance $\\|x^k - x^{k-1}\\| < \epsilon_x$, exit with `ExitStatus.CONVERGED`
 
-1. Calculate a next candidate, $x^{k+1}$ based on $x^{k}$, $F$, and $J$
+1. Try to calculate a next candidate, $x^{k+1}$ based on $x^{k}$, $F$, and $J$; if the attempt results in an exception, exit with `ExitStatus.INVALID`
 
 1. Increase the counter, $k \leftarrow k + 1$
 
