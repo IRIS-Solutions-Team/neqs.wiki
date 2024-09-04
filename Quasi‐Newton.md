@@ -12,7 +12,7 @@ J \equiv \begin{bmatrix}
 \end{bmatrix}
 $$
 
-To assess convergence, a certain vector norm is used (L1, L2, Linf, or such), $\\| x \\|: R^n \to R$.
+To assess convergence, a vector norm of order $z$ is used, $\\| x \\|: R^n \to R$.
 
 
 
@@ -44,7 +44,7 @@ Setting | Description | Permissible values
 `max_iterations` | Max count of iterations, $k_\text{max}$ | Any integer zero or positive
 `func_tolerance` | Function tolerance, $\epsilon_y$ | A positive number
 `step_tolerance` | Step tolerance, $\epsilon_x$ | A positive number or `float("inf")`
-`norm_order` | Order of the vector norm | `None`, `1`, `float("inf")`, see help on `scipy.linalg.norm`
+`norm_order` | Order of the vector norm, $z$ | `None`, `1`, `float("inf")`, see help on `scipy.linalg.norm`
 
 
 
