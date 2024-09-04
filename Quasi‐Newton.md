@@ -41,9 +41,9 @@ To assess convergence, a certain vector norm is used (L1, L2, Linf, or such), $\
 
 Setting | Description | Permissible values
 ---|---|---
-`max_iterations` | Max count of iterations, $ | Any integer zero or positive
-`func_tolerance` | Function tolerance, $epsilon_y$ | A positive number
-`step_tolerance` | Step tolerance, $k_\text{max}$ | A positive number or `float("inf")`
+`max_iterations` | Max count of iterations, $k_\text{max}$ | Any integer zero or positive
+`func_tolerance` | Function tolerance, $\epsilon_y$ | A positive number
+`step_tolerance` | Step tolerance, $\epsilon_x$ | A positive number or `float("inf")`
 
 
 
