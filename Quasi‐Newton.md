@@ -1,7 +1,7 @@
 
 # Objective
 
-For a given vector function $F: \ R^n \to R^n$, find $x$ such that $F(x) = 0$. The quasi-Newton family of methods uses the Jacobian defined as
+For a given vector function $F: \ R^n \to R^n$, find $x$ such that $F(x) = 0$. The quasi-Newton family of methods uses the Jacobian in the process, defined as
 
 
 $$
